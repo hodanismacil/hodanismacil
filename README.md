@@ -21,6 +21,6 @@ Full-Stack & Frontend Developer based in **Hargeisa, Somaliland**, building clea
 ### 📬 Get in Touch / Send a Message
 Have a project idea, freelance opportunity, or role to discuss? Reach out directly:
 
-* **Email:** [Send me an email](hodanismacil256@gmail.com)
+ **Email:**[Send me an email](mailto:hodanismacil256@gmail.com)
 * **Portfolio:** [https://partfolio-lake.vercel.app/](https://partfolio-lake.vercel.app/)
 * **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/hodan-ismacil-15166038a)
