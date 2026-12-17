@@ -1,4 +1,4 @@
-## Hi there 👋
+
 ### Hi there, I'm Hodan Ismacil 👋
 
 Full-Stack & Frontend Developer based in **Hargeisa, Somaliland**, building clean, responsive web applications and practical software solutions.
